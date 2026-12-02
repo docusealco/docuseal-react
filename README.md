@@ -98,7 +98,7 @@ app.listen(8080, () => {
 
 Obtain secret API token (`DOCUSEAL_TOKEN` env variable) to sign JWT from [https://console.docuseal.com/api](https://console.docuseal.com/api).
 
-Find Express.js example project [here](https://github.com/docusealco/docuseal-react-examples/tree/master/expess-app).
+Find Express.js example project [here](https://github.com/docusealco/docuseal-react-examples/tree/master/express-app).
 
 #### Next.js SSR
 ```js

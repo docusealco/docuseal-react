@@ -339,7 +339,7 @@ const DocusealForm = ({
         'data-external-id': externalId || applicationKey,
         'data-expand': booleanToAttr(expand),
         'data-minimize': booleanToAttr(minimize),
-        'data-order-as-on-page': orderAsOnPage,
+        'data-order-as-on-page': booleanToAttr(orderAsOnPage),
         'data-preview': booleanToAttr(preview),
         'data-dry-run': booleanToAttr(dryRun),
         'data-go-to-last': booleanToAttr(goToLast),
